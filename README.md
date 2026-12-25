@@ -19,7 +19,7 @@ books/novel-01/novel-01-ch3.txt   (মা)
 
 | Book ID | বইয়ের নাম | পর্ব ID সমূহ |
 |---|---|---|
-| `novel-01` | নন্দিত নরকে | `novel-01-ch1`, `novel-01-ch2`, `novel-01-ch3`, `novel-01-ch4`, `novel-01-ch5`, `novel-01-ch6` |
+| `novel-01` | নন্দিত নরকে | `novel-01-ch1`, `novel-01-ch2`, `novel-01-ch3`, `novel-01-ch4`, `novel-01-ch5`, `novel-01-ch6`,`novel-01-ch7` |
 | `novel-02` | শঙ্খনীল কারাগার | `novel-02-ch1`, `novel-02-ch2` |
 | `novel-03` | জোছনা ও জননীর গল্প | `novel-03-ch1`, `novel-03-ch2` |
 | `novel-04` | মধ্যাহ্ন | `novel-04-ch1`, `novel-04-ch2` |
